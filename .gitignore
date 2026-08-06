@@ -12,6 +12,9 @@ Gemfile.lock
 node_modules
 package-lock.json
 
+# Local source material used to write portfolio entries
+projects/
+
 # Ignore the vendor file at root level and bundle for alternative installation
 /vendor/
 .bundle/

@@ -1,0 +1,56 @@
+---
+layout: single
+---
+
+<section class="lang-en block">
+  <p class="project-lead">{{ page.summary_en }}</p>
+  <h2>Project context</h2>
+  <p>{{ page.context_en }}</p>
+  <h2>Purpose</h2>
+  <p>{{ page.purpose_en }}</p>
+  <h2>Technical focus</h2>
+  <p>{{ page.focus_en }}</p>
+  <h2>System breakdown</h2>
+  <ul class="project-breakdown">{% for item in page.highlights_en %}<li>{{ item }}</li>{% endfor %}</ul>
+  <h2>Repository guide</h2>
+  <p>{{ page.repository_en }}</p>
+  <h2>Evidence and status</h2>
+  <p>{{ page.evidence_en }}</p>
+</section>
+
+<section class="lang-zh block">
+  <p class="project-lead">{{ page.summary_zh }}</p>
+  <h2>项目背景</h2>
+  <p>{{ page.context_zh }}</p>
+  <h2>项目目的</h2>
+  <p>{{ page.purpose_zh }}</p>
+  <h2>技术重点</h2>
+  <p>{{ page.focus_zh }}</p>
+  <h2>系统拆解</h2>
+  <ul class="project-breakdown">{% for item in page.highlights_zh %}<li>{{ item }}</li>{% endfor %}</ul>
+  <h2>仓库阅读指南</h2>
+  <p>{{ page.repository_zh }}</p>
+  <h2>验证与状态</h2>
+  <p>{{ page.evidence_zh }}</p>
+</section>
+
+{% if page.gallery %}
+  <h2><span class="lang-en">Design and results</span><span class="lang-zh">设计与效果</span></h2>
+  <div class="project-gallery">
+    {% for image in page.gallery %}
+      <figure class="project-figure">
+        <a href="{{ image.source }}">
+          <img src="{{ page.url | append: image.file | relative_url }}" alt="{{ image.alt_en }} / {{ image.alt_zh }}" loading="lazy" decoding="async">
+        </a>
+        <figcaption>
+          <span class="lang-en">{{ image.caption_en }} <a href="{{ image.source }}">Source ↗</a></span>
+          <span class="lang-zh">{{ image.caption_zh }} <a href="{{ image.source }}">原图 ↗</a></span>
+        </figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+{% endif %}
+
+<h2><span class="lang-en">Technologies</span><span class="lang-zh">技术栈</span></h2>
+<p class="project-tags">{% for technology in page.technologies %}<span>{{ technology }}</span>{% endfor %}</p>
+<p class="project-links"><a href="{{ page.github }}">View source on GitHub ↗</a></p>

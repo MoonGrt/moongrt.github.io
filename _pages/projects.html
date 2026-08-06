@@ -1,0 +1,63 @@
+---
+layout: archive
+title: "Projects"
+permalink: /projects/
+author_profile: true
+---
+
+<section class="lang-en block">
+  <p>This portfolio connects architecture ideas to executable evidence through independent RTL, shared reference models, reproducible verification, embedded software, and implementation-aware evaluation.</p>
+</section>
+<section class="lang-zh block">
+  <p>本项目集通过独立 RTL、共享参考模型、可复现验证、嵌入式软件和面向实现的评估，将体系结构构想转化为可执行证据。</p>
+</section>
+
+<h2><span class="lang-en">Featured Hardware Systems</span><span class="lang-zh">精选硬件系统</span></h2>
+{% assign featured = site.projects | where: "featured", true | sort: "order" %}
+<div class="project-grid project-grid--featured">
+  {% for project in featured %}
+    <article class="project-card">
+      <header class="project-card__header">
+        <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+        <a class="project-card__github" href="{{ project.github }}">GitHub ↗</a>
+      </header>
+      <p class="project-card__summary"><span class="lang-en">{{ project.summary_en }}</span><span class="lang-zh">{{ project.summary_zh }}</span></p>
+      <div class="project-card__details lang-en">
+        <p><strong>Purpose</strong>{{ project.purpose_en }}</p>
+        <p><strong>Technical focus</strong>{{ project.focus_en }}</p>
+      </div>
+      <div class="project-card__details lang-zh block">
+        <p><strong>项目目的</strong>{{ project.purpose_zh }}</p>
+        <p><strong>技术重点</strong>{{ project.focus_zh }}</p>
+      </div>
+      <p class="project-tags">{% for technology in project.technologies %}<span>{{ technology }}</span>{% endfor %}</p>
+    </article>
+  {% endfor %}
+</div>
+
+{% for category in site.data.project_categories %}
+  <h2><span class="lang-en">{{ category.en }}</span><span class="lang-zh">{{ category.zh }}</span></h2>
+  {% assign items = site.projects | where: "category", category.key | sort: "order" %}
+  <div class="project-grid">
+    {% for project in items %}
+      {% unless project.featured %}
+        <article class="project-card">
+          <header class="project-card__header">
+            <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+            <a class="project-card__github" href="{{ project.github }}">GitHub ↗</a>
+          </header>
+          <p class="project-card__summary"><span class="lang-en">{{ project.summary_en }}</span><span class="lang-zh">{{ project.summary_zh }}</span></p>
+          <div class="project-card__details lang-en">
+            <p><strong>Purpose</strong>{{ project.purpose_en }}</p>
+            <p><strong>Technical focus</strong>{{ project.focus_en }}</p>
+          </div>
+          <div class="project-card__details lang-zh block">
+            <p><strong>项目目的</strong>{{ project.purpose_zh }}</p>
+            <p><strong>技术重点</strong>{{ project.focus_zh }}</p>
+          </div>
+          <p class="project-tags">{% for technology in project.technologies %}<span>{{ technology }}</span>{% endfor %}</p>
+        </article>
+      {% endunless %}
+    {% endfor %}
+  </div>
+{% endfor %}

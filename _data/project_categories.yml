@@ -1,0 +1,12 @@
+- key: architecture
+  en: Computing Architecture and Accelerators
+  zh: 计算体系结构与加速器
+- key: fpga
+  en: FPGA, SoC, and Vision
+  zh: FPGA、SoC 与视觉
+- key: robotics
+  en: Robotics and Embedded Systems
+  zh: 机器人与嵌入式系统
+- key: tools
+  en: Tools and Other Projects
+  zh: 工具与其他项目

@@ -13,7 +13,7 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"><span class="lang-en">{{ link.en }}</span><span class="lang-zh">{{ link.zh }}</span></a></li>
           {% endfor %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
@@ -21,6 +21,11 @@
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+    </div>
+    <div class="site-language-toggle" aria-label="Language selector">
+      <button type="button" data-language="en" aria-label="Switch to English">EN</button>
+      <span>/</span>
+      <button type="button" data-language="zh" aria-label="切换至中文">CN</button>
     </div>
   </div>
 </div>

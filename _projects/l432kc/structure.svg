@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+  <title id="title">L432KC experiment structure</title>
+  <desc id="desc">Three embedded experiments share STM32L432KC system support.</desc>
+  <rect width="960" height="500" rx="24" fill="#f8fafc"/>
+  <text x="48" y="62" font-family="sans-serif" font-size="28" font-weight="700" fill="#0f172a">STM32L432KC Experiments</text>
+  <text x="48" y="92" font-family="sans-serif" font-size="15" fill="#64748b">Repository structure · reconstructed from the source tree</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="330" y="130" width="300" height="70" rx="14" fill="#0f766e"/><text x="480" y="173" font-size="22" font-weight="700" fill="white">STM32L432KC + Mbed OS</text>
+    <path d="M480 200V250M185 250H775M185 250V285M480 250V285M775 250V285" stroke="#64748b" stroke-width="3" fill="none"/>
+    <g fill="#e0f2fe" stroke="#0284c7" stroke-width="2"><rect x="75" y="285" width="220" height="105" rx="14"/><rect x="370" y="285" width="220" height="105" rx="14"/><rect x="665" y="285" width="220" height="105" rx="14"/></g>
+    <g fill="#0c4a6e" font-size="22" font-weight="700"><text x="185" y="330">car/</text><text x="480" y="330">gate/</text><text x="775" y="330">sys/</text></g>
+    <g fill="#475569" font-size="15"><text x="185" y="361">mobile application</text><text x="480" y="361">interactive control</text><text x="775" y="361">shared System.cpp</text></g>
+  </g>
+</svg>

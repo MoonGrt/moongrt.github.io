@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">OpenPeriph project structure</title>
+  <desc id="desc">Three RTL backends connect peripheral IP to board projects and embedded software.</desc>
+  <rect width="960" height="540" rx="24" fill="#f8fafc"/>
+  <text x="48" y="62" font-family="sans-serif" font-size="28" font-weight="700" fill="#0f172a">OpenPeriph</text>
+  <text x="48" y="92" font-family="sans-serif" font-size="15" fill="#64748b">Repository structure · reconstructed from the source tree</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g fill="#e0f2fe" stroke="#0284c7" stroke-width="2"><rect x="60" y="140" width="240" height="78" rx="13"/><rect x="360" y="140" width="240" height="78" rx="13"/><rect x="660" y="140" width="240" height="78" rx="13"/></g>
+    <g fill="#0c4a6e" font-size="21" font-weight="700"><text x="180" y="187">Verilog</text><text x="480" y="187">Chisel</text><text x="780" y="187">SpinalHDL</text></g>
+    <path d="M180 218V270H480M480 218V270M780 218V270H480" stroke="#64748b" stroke-width="3" fill="none"/>
+    <rect x="255" y="270" width="450" height="72" rx="14" fill="#0f766e"/><text x="480" y="300" font-size="20" font-weight="700" fill="white">Peripheral and graphics IP</text><text x="480" y="327" font-size="14" fill="#ccfbf1">APB · AHB · AXI integration</text>
+    <path d="M480 342V385M265 385H695M265 385V410M695 385V410" stroke="#64748b" stroke-width="3" fill="none"/>
+    <g fill="#fef3c7" stroke="#d97706" stroke-width="2"><rect x="120" y="410" width="290" height="78" rx="13"/><rect x="550" y="410" width="290" height="78" rx="13"/></g>
+    <g fill="#78350f" font-size="19" font-weight="700"><text x="265" y="457">project/ · FPGA boards</text><text x="695" y="457">software/ · BSP and demos</text></g>
+  </g>
+</svg>

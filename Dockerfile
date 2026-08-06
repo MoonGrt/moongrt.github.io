@@ -1,4 +1,4 @@
-# Base image: Ruby with necessary dependencies for Jekyll
+# Base image for MoonGrt's static site
 FROM ruby:3.2
 
 # Install dependencies
@@ -31,5 +31,5 @@ RUN gem install connection_pool:2.5.0
 RUN gem install bundler:2.3.26
 RUN bundle install
 
-# Command to serve the Jekyll site
+# Serve the MoonGrt site
 CMD ["jekyll", "serve", "-H", "0.0.0.0", "-w", "--config", "_config.yml,_config_docker.yml"]

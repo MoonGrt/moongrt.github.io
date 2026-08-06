@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+  <title id="title">Cortex knowledge system structure</title>
+  <desc id="desc">A Git-based flow from inbox capture through knowledge organization to execution and reusable templates.</desc>
+  <rect width="960" height="500" rx="24" fill="#f8fafc"/>
+  <text x="48" y="62" font-family="sans-serif" font-size="28" font-weight="700" fill="#0f172a">Cortex</text>
+  <text x="48" y="92" font-family="sans-serif" font-size="15" fill="#64748b">Repository structure · reconstructed from the source tree</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g fill="#ede9fe" stroke="#7c3aed" stroke-width="2"><rect x="65" y="180" width="180" height="94" rx="14"/><rect x="270" y="180" width="180" height="94" rx="14"/><rect x="475" y="180" width="180" height="94" rx="14"/><rect x="680" y="180" width="215" height="94" rx="14"/></g>
+    <g fill="#3b0764" font-size="20" font-weight="700"><text x="155" y="218">inbox/</text><text x="360" y="218">knowledge/</text><text x="565" y="218">execution/</text><text x="787" y="218">meta/template/</text></g>
+    <g fill="#6b21a8" font-size="14"><text x="155" y="247">capture</text><text x="360" y="247">organize</text><text x="565" y="247">practice</text><text x="787" y="247">reuse</text></g>
+    <path d="M245 227H270M450 227H475M655 227H680" stroke="#7c3aed" stroke-width="4" marker-end="url(#arrow)"/>
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7c3aed"/></marker></defs>
+    <rect x="265" y="355" width="430" height="68" rx="14" fill="#0f766e"/><text x="480" y="385" font-size="19" font-weight="700" fill="white">Git version history</text><text x="480" y="408" font-size="14" fill="#ccfbf1">ideas ↔ engineering practice ↔ environment</text>
+    <path d="M155 274V320H480V355M360 274V320M565 274V320M787 274V320H480" stroke="#0f766e" stroke-width="3" fill="none"/>
+  </g>
+</svg>
